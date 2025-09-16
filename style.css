@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+  }
+  
+  .header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, red, orange);
+    padding: 20px;
+    color: white;
+  }
+  
+  .header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .topo {
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    padding-left: 60px;
+  }
+  
+  .topo a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding-top: 60px;
+  }
+  
+  .cardapio {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  .pizza {
+    text-align: center;
+  }
+  
+  .pizza img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+  }
+  
+  .pedido {
+    background-color: yellow;
+    text-align: center;
+    padding: 15px;
+    font-weight: bold;
+  }
+  
+  .pedido a {
+    text-decoration: none;
+    color: black;
+  }
+  
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+  
+  .form label {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .form input {
+    flex: 1;
+    padding: 8px;
+    margin-left: 10px;
+  }
+  
+  button {
+    padding: 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .MELHORES {
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    padding-right: 500px ;
+  }
